@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['keo', 'pin', 'tay']
+
+roboflow:
+  workspace: test-uwiwi
+  project: demo1-edv48
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/test-uwiwi/demo1-edv48/dataset/2
